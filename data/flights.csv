@@ -1,0 +1,7 @@
+flight_id,origin,destination
+1,DEL,BOM
+2,DEL,HYD
+3,DEL,BLR
+4,BOM,DEL
+5,BOM,BLR
+6,BOM,MAA
